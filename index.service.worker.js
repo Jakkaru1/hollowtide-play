@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1795869154|5314115';
+const CACHE_VERSION = '1796241319|6092310';
 /** @type {string} */
 const CACHE_PREFIX = 'Hollowtide-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
